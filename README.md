@@ -7,3 +7,15 @@
 **Direkt im Browser, am Handy und am PC. Ohne Installation.**
 
 </div>
+
+<br>
+
+<div align="center">
+
+<a href="https://ipivas-studios.github.io/Beejay-Simulator/"><img src="beejay-simulator.jpg" alt="Beejay Simulator – jetzt spielen" width="100%"></a>
+
+# 🐐 [JETZT SPIELEN: Beejay Simulator](https://ipivas-studios.github.io/Beejay-Simulator/) 🐐
+
+**Direkt im Browser, am besten am PC mit Tastatur. Ohne Installation.**
+
+</div>
