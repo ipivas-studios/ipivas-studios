@@ -19,3 +19,15 @@
 **Direkt im Browser, am besten am PC mit Tastatur. Ohne Installation.**
 
 </div>
+
+<br>
+
+<div align="center">
+
+<a href="https://ipivas-studios.github.io/Maiki-Plaiki/"><img src="maiki-plaiki.jpg" alt="Maiki Plaiki – jetzt spielen" width="100%"></a>
+
+# 🌽 [JETZT SPIELEN: Maiki Plaiki](https://ipivas-studios.github.io/Maiki-Plaiki/) 🌽
+
+**Direkt im Browser, am Handy und am PC. Ohne Installation.**
+
+</div>
