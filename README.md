@@ -31,3 +31,15 @@
 **Direkt im Browser, am Handy und am PC. Ohne Installation.**
 
 </div>
+
+<br>
+
+<div align="center">
+
+<a href="https://ipivas-studios.github.io/Dino-VI/dino-sturm/"><img src="dino-sturm.jpg" alt="Dino-Sturm auf Brutzel – jetzt spielen" width="100%"></a>
+
+# 🍟 [JETZT SPIELEN: Dino-Sturm auf Brutzel](https://ipivas-studios.github.io/Dino-VI/dino-sturm/) 🍟
+
+**Direkt im Browser, allein oder online mit bis zu 4 Leuten, am Handy und am PC. Ohne Installation.**
+
+</div>
