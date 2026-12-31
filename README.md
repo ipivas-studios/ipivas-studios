@@ -43,3 +43,16 @@
 **Direkt im Browser, allein oder online mit bis zu 4 Leuten, am Handy und am PC. Ohne Installation.**
 
 </div>
+
+
+<br>
+
+<div align="center">
+
+<a href="https://ipivas-studios.github.io/Dino-VI/klonk/"><img src="klonk.jpg" alt="Klonk-Testwiese – jetzt spielen" width="100%"></a>
+
+# ⛏️ [JETZT SPIELEN: Klonk-Testwiese](https://ipivas-studios.github.io/Dino-VI/klonk/) ⛏️
+
+**Mini-Demo zu einem neuen Spiel. Direkt im Browser, am Handy, am PC und mit Controller. Ohne Installation.**
+
+</div>
