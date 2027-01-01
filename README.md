@@ -53,6 +53,6 @@
 
 # ⛏️ [JETZT SPIELEN: Klonk-Testwiese](https://ipivas-studios.github.io/Dino-VI/klonk/) ⛏️
 
-**Mini-Demo zu einem neuen Spiel. Direkt im Browser, am Handy, am PC und mit Controller. Ohne Installation.**
+**Playtest mit Dungeon und Koop für bis zu 4 Leute. Direkt im Browser, am Handy, am PC und mit Controller. Ohne Installation.**
 
 </div>
